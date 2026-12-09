@@ -7,7 +7,7 @@ const CONFIG = {
     // Exemplo: "34:00" = 34 minutos | "00:30" = 30 segundos (para testes)
     // Nota: 3 segundos extras são adicionados automaticamente como
     // compensação pelo tempo médio até o lead dar play no vídeo
-    tempoDeDelay: "23:00",
+    tempoDeDelay: "21:21",
 
     // 🔗 Links de Checkout JVZoo (GLPatches) — Affiliate ID 3662583
     // {clickid} é trocado automaticamente pelo "tid" que chega na URL da página
